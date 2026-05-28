@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/platform/trunk/src/Core/System/SystemConfig/Schema/config.xsd">
+  <card>
+    <title>MakePay API</title>
+    <title lang="de-DE">MakePay API</title>
+
+    <input-field type="text">
+      <name>keyId</name>
+      <label>MakePay Key ID</label>
+      <label lang="de-DE">MakePay Key ID</label>
+      <required>true</required>
+    </input-field>
+
+    <input-field type="password">
+      <name>keySecret</name>
+      <label>MakePay Key Secret</label>
+      <label lang="de-DE">MakePay Key Secret</label>
+      <required>true</required>
+    </input-field>
+
+    <input-field type="password">
+      <name>webhookSecret</name>
+      <label>MakePay Webhook Secret</label>
+      <label lang="de-DE">MakePay Webhook Secret</label>
+      <required>true</required>
+    </input-field>
+
+    <input-field type="text">
+      <name>baseUrl</name>
+      <label>Partner API Base URL</label>
+      <defaultValue>https://www.makecrypto.io</defaultValue>
+    </input-field>
+
+    <input-field type="text">
+      <name>checkoutBaseUrl</name>
+      <label>Checkout Base URL</label>
+      <defaultValue>https://makepay.io</defaultValue>
+    </input-field>
+
+    <input-field type="bool">
+      <name>sendPaymentRequestEmail</name>
+      <label>Send payment request email</label>
+      <defaultValue>true</defaultValue>
+    </input-field>
+  </card>
+</config>
