@@ -24,7 +24,7 @@ After installing and activating the plugin, configure:
 Configure MakePay webhooks to send signed events to:
 
 ```text
-https://your-shop.example/makepay/webhook
+https://demo-shop.example/makepay/webhook
 ```
 
 ## Development Validation
